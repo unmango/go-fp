@@ -7,6 +7,7 @@
   version,
 }:
 buildGoApplication {
+  enableParallelBuilding = true;
   inherit go pname version;
 
   src = lib.cleanSource ../.;
